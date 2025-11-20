@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlmodel
+pydantic
+requests
+firebase-admin
+python-multipart
+sqlalchemy
